@@ -1,0 +1,60 @@
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #3B2314;
+    height: auto;
+}
+
+.logo img {
+    height: 120px;
+}
+
+.logo {
+    padding: 20px;
+    border: #F5EBDD solid 2px;
+    margin: 20px;
+    border-radius: 50%;
+}
+
+header nav {
+    display: flex;
+    gap: 16px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #F5EBDD;
+    font-family: Montserrat, sans-serif;
+    font-size: 16px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+}
+
+.hero {
+    display: flex;
+    margin-top: 48px;
+    background-image: url(Café-Grãos.png);
+    max-width: 1200px;
+    
+}
+
+.hero-descricao {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+.hero-descricao h1 {
+    color: rgb(240, 210, 131);
+    font-family: Montserrat, sans-serif;
+    font-size: 60px;
+}
+
+.hero-descricao p {
+    color: white;
+}
